@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>VertPrestige Gazon - Entretien et installation de gazon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background: #2E7D32;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      display: flex;
+      gap: 40px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+      white-space: nowrap;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #A5D6A7;
+    }
+
+    .spacer {
+      height: 90px;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80') center/cover;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      font-size: 32px;
+      font-weight: bold;
+      text-align: center;
+      padding: 0 10px;
+    }
+
+    section {
+      padding: 40px;
+      background: white;
+      margin: 20px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #2E7D32;
+      margin-bottom: 20px;
+    }
+
+    .services, .tarifs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #e8f5e9;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #c8e6c9;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #1b5e20;
+    }
+
+    footer {
+      background: #1B1B1B;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#reservation">Réservation</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="spacer"></div>
+
+<div class="hero">
+  Un gazon impeccable, sans effort 🌱
+</div>
+
+<section id="services">
+  <h2>Nos services</h2>
+
+  <div class="services">
+
+    <div class="card">
+      <h3>Entretien de gazon</h3>
+      <p>Tonte régulière, bordures, ramassage, entretien complet pour un gazon toujours propre et uniforme.</p>
+    </div>
+
+    <div class="card">
+      <h3>Nettoyage saisonnier</h3>
+      <p>Nettoyage de printemps et ramassage des feuilles d’automne.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="tarifs">
+  <h2>Tarifs</h2>
+
+  <div class="tarifs">
+
+    <div class="card">
+      <h3>Tonte de gazon</h3>
+      <p>À partir de <strong>22$/heure</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h3>Nettoyage de printemps</h3>
+      <p>À partir de <strong>120$</strong> selon la taille du terrain.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="reservation">
+  <h2>Réserver une plage horaire</h2>
+
+  <p>Choisissez la date et l’heure qui vous conviennent :</p>
+
+  <iframe 
+    src="https://calendly.com/vertprestigegazon/tonte-de-gazon"
+    style="width:100%; height:650px; border:0; border-radius:10px;">
+  </iframe>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <p><strong>Pour prendre contact :</strong></p>
+
+  <p><strong>Courriel :</strong> VertPrestigeGazon@outlook.com</p>
+  <p><strong>Région desservie :</strong> Saint‑Lambert</p>
+
+  <p>Nous répondons rapidement — toujours dans la même semaine.</p>
+</section>
+
+<footer>
+  © 2026 VertPrestige Gazon — Tous droits réservés
+</footer>
+
+</body>
+</html>
